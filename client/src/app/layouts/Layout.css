@@ -1,0 +1,21 @@
+.wrapper {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.nav__nav-list {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    row-gap: .5rem;
+}
+
+@media (max-width: 360px) {
+    .nav__nav-list {
+        display: grid;
+        gap: .5rem;
+    }
+}
+

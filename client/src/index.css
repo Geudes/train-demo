@@ -1,0 +1,22 @@
+@font-face {
+  font-family: Inter;
+  src: url('./shared/assets/fonts/Inter-VariableFont_opsz\,wght.ttf');
+}
+
+:root {
+
+
+  --accent-color: hsl(317, 81%, 55%);
+  --accent-color-20: hsl(317, 100%, 85%);
+  --main-color: hsl(316, 75%, 11%);
+  --main-color-20: hsl(316, 20%, 80%);
+
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}

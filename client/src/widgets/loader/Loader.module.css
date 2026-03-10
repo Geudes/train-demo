@@ -1,0 +1,14 @@
+.loader {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    border: 8px solid blue;
+    border-bottom: 8px solid lightblue;
+    animation: spin 1s infinite linear;
+}
+
+@keyframes spin {
+    to {
+        rotate: 360deg;
+    }
+}
